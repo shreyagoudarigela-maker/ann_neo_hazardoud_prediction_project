@@ -1,0 +1,13 @@
+
+df_neo.csv
+ANN_X_train_trans.csv
+ANN_X_test_trans.csv
+ANN_y_train.csv
+ANN_y_test.csv
+desktop.ini
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
