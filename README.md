@@ -20,7 +20,7 @@ The final Optuna-based ANN model is integrated into a Streamlit web application.
 
 **Live Application:**
 
-(https://annneohazardoudpredictionproject-annproject123.streamlit.app/)
+https://annneohazardoudpredictionproject-annproject123.streamlit.app/
 
 ---
 
@@ -488,15 +488,6 @@ The dashboard provides an overview of the Near-Earth Object Hazard Prediction Sy
 Users can enter the physical and orbital characteristics of a Near-Earth Object to generate an individual prediction.
 
 ![Single Prediction Screenshot](screenshots/Single_prediction.png)
-
-
-### 🔮 3. Prediction Result
-
-The application displays the predicted hazard category along with the hazardous probability.
-
-![Prediction Result Screenshot 1](Screenshots/prediction_result_1.png)
-
-![Prediction Result Screenshot 2](Screenshots/prediction_result_2.png)
 
 ### 📂 4. Batch Prediction
 
