@@ -479,17 +479,16 @@ https://annneohazardoudpredictionproject-annproject123.streamlit.app/
 
 The dashboard provides an overview of the Near-Earth Object Hazard Prediction System and introduces the application.
 
-![Dashboard Screenshot 1](Screenshots/dashboard_1.png)
+![Dashboard Screenshot 1](screenshots/Dashboard1.png)
 
-![Dashboard Screenshot 2](Screenshots/dashboard_2.png)
+![Dashboard Screenshot 2](screenshots/Dashboard2.png)
 
 ### 🔍 2. Single NEO Prediction
 
 Users can enter the physical and orbital characteristics of a Near-Earth Object to generate an individual prediction.
 
-![Single Prediction Screenshot 1](Screenshots/single_prediction_1.png)
+![Single Prediction Screenshot](screenshots/Single_prediction.png)
 
-![Single Prediction Screenshot 2](Screenshots/single_prediction_2.png)
 
 ### 🔮 3. Prediction Result
 
@@ -503,19 +502,19 @@ The application displays the predicted hazard category along with the hazardous 
 
 Users can upload a CSV file containing multiple Near-Earth Object records and generate predictions for multiple objects.
 
-![Batch Prediction Screenshot 1](Screenshots/batch_prediction_1.png)
+![Batch Prediction Screenshot 1](screenshots/Batch_prediction1.png)
 
-![Batch Prediction Screenshot 2](Screenshots/batch_prediction_2.png)
+![Batch Prediction Screenshot 2](screenshots/Batch_prediction2.png)
 
-![Batch Prediction Screenshot 3](Screenshots/batch_prediction_3.png)
+![Batch Prediction Screenshot 3](screenshots/Batch_prediction3.png)
 
 ### 📊 5. Analytics
 
 The analytics section displays prediction-related metrics and visualizations based on batch prediction results.
 
-![Analytics Screenshot 1](Screenshots/analytics_1.png)
+![Analytics Screenshot 1](screenshots/Analytics1.png)
 
-![Analytics Screenshot 2](Screenshots/analytics_2.png)
+![Analytics Screenshot 2](screenshots/Analytics2.png)
 
 ### 📌 6. About Project
 
@@ -523,7 +522,9 @@ This section provides information about the project, its objectives, workflow, a
 
 ![About Project Screenshot 1](screenshots/About_project1.png)
 
-![About Project Screenshot 2](Screenshots/about_project_2.png)
+![About Project Screenshot 2](screenshots/About_project2.png)
+
+![About Project Screenshot 3](screenshots/About_project3.png)
 
 ---
 
@@ -780,4 +781,4 @@ Specialization: Artificial Intelligence and Machine Learning
 
 **LinkedIn:** https://www.linkedin.com/in/shreya-arigela
 
-**GitHub:** https://github.com/shreyagoudarigela-maker
+**GitHub:** https://github.com/shreyagoudarigela-maker/ann_neo_hazardoud_prediction_project.git
