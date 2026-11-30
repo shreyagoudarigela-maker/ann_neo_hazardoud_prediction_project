@@ -20,7 +20,7 @@ The final Optuna-based ANN model is integrated into a Streamlit web application.
 
 **Live Application:**
 
-https://annneohazardoudpredictionproject-annproject123.streamlit.app/
+(https://annneohazardoudpredictionproject-annproject123.streamlit.app/)
 
 ---
 
