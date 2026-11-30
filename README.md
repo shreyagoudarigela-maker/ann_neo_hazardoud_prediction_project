@@ -770,6 +770,5 @@ This project provides practical experience in combining Deep Learning, hyperpara
 B.Tech in Computer Science and Engineering  
 Specialization: Artificial Intelligence and Machine Learning
 
-**LinkedIn:** https://www.linkedin.com/in/shreya-arigela
-
+**LinkedIn:** https://lnkd.in/p/dZ6DcJir
 **GitHub:** https://github.com/shreyagoudarigela-maker/ann_neo_hazardoud_prediction_project.git
